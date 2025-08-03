@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.pbtn{
+    display: flex;
+    justify-content: start;
+    padding-bottom: -10px;
+    border-bottom: 1px solid rgb(177, 177, 177);
+    gap: 40px;
+}
+.pbtn button{
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    background-color: #fff;
+    border-bottom: 2px solid #fff;
+    transition: all .2s ease-in-out;
+    padding-bottom: 11px;
+}
+.pbtn button:active{
+    color: blue;
+    border-bottom: 1px solid blue;
+}
+.pbtn button:hover{
+    color: blue;
+    border-bottom: 2px solid blue;
+}
+
+
+.tab-btn {
+  cursor: pointer;
+  font-size: 16px;
+  border: none;
+  background-color: #fff;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease-in-out;
+  padding-bottom: 11px;
+  color: gray;
+  font-weight: 500;
+}
+
+.tab-btn:hover {
+  color: blue;
+  border-bottom: 2px solid blue;
+}
+
+
+.tab-btn.active {
+  color: blue;
+  border-bottom: 2px solid blue;
+  font-weight: 500;
+}
+
+.overview{
+    margin-top: 10px;
+}
+.overview h2{
+    color: #012970;
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.overview>p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #515151;
+    margin-bottom: 5px;
+}
+.overview>div{
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    margin-top: 22px;
+}
+.overview h3{
+    color: rgba(1, 41, 112, 0.6);
+    font-weight: 400;
+    font-size: 18px;
+}
+@media(max-width:900px){
+    
+    .pbtn{
+        gap: 15px;
+    }
+    .pbtn button{
+        font-size: 13px;
+    }
+
+}

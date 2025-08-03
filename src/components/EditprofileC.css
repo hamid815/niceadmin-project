@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.edit-pro{
+    margin-top: 15px;
+}
+.edit-pro>div{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    margin-top: 10px;
+}
+.blue-btn{
+    background-color: #0d6efd;
+}
+.red-btn{
+    background-color: red;
+    margin-left: 3px;
+}
+.blue-btn,.red-btn{
+    padding: 10px;
+    border-radius: 3px;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+.pi{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+.edit-pro input, .edit-pro textarea{
+    padding: 10px 20px;
+    border: 1px solid rgb(213, 212, 212);
+    border-radius: 5px;
+    font-size: 16px;
+    color: rgb(58, 58, 58);
+}
+.edit-pro h3{
+    color: rgba(1, 41, 112, 0.6);
+    font-size: 17px;
+    font-weight: 500;
+}
+.save-change{
+    margin: 10px auto;
+    padding: 10px 15px;
+    color: #fff;
+    background-color: #0d6efd;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+.prof-setting{
+    margin-top: 15px;
+}
+.prof-setting>div{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+.prof-setting>div>div{
+    display: grid;
+    grid-template-columns: .3fr 2fr;
+    margin-top: 10px;
+    gap: 10px;
+    cursor: pointer;
+}
+.chPassword{
+    margin-top: 15px;
+}
+.chPassword>div>div{
+    display: grid;
+    grid-template-columns: .5fr 2fr;
+    margin-bottom: 10px;
+}
+.chPassword input{
+    padding: 7px 10px;
+}

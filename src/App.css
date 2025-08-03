@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f6f9ff;
+    color: #333;
+}
+.allcontainer.with-sidebar > div {
+  margin-left: 270px;
+  width: calc(100% - 310px);
+  transition: all 0.3s ease;
+}
+
+.allcontainer.no-sidebar > div {
+  margin-left: 0;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+@media screen and (max-width: 1250px) {
+  .allcontainer.with-sidebar > div {
+    margin-left: 0;
+    width: 100%;
+  }
+}

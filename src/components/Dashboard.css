@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f6fafe;
+    padding: 0 10px;
+
+}
+.dashboard{
+    margin-top: 58px;
+    margin-left:270px ;
+    width: calc(100% - 310px);
+    height: calc(100% - 58px);
+    padding: 10px;
+    background-color: #f6fafe;
+}
+.dashboard h1{
+    margin-top: 10px;
+    color: #00033e;
+}
+.dashboard>p{
+    margin-bottom: 20px;
+}
+.dashboardCont{
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 40px;
+}
+.dashboardLeft{
+    width: 58%;
+    height: 100%;
+    float: left;
+    
+    
+}
+.dashboardLeftTop{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.dashboardLeftTop>div{
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    width: 31%;
+}
+.dashboardLeftTop>div>div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.dashboardLeftTop>div>div>h3{
+    font-size: 20px;
+    color: #00033e;
+}
+.dashboardLeftTop>div>div>h3>span{
+    font-size: 15px;
+    color: #494949;
+}
+.dashboardLeftTop>div>div>button{
+    /* padding: 10px 15px; */
+    background-color: #fff;
+    font-size: 20px;
+    color: #3f3f3f;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.dashboardLeftTop>div>div>i{
+    font-size: 45px;
+    color: #00033e;
+    padding: 0;
+}
+.dashboardLeftTop>div>div>div{
+    margin-top: 20px;
+}
+.loopchart{
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 40px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.137);
+    border-radius: 5px;
+}
+.loopDiv{
+    display: flex;
+    justify-content: space-between;
+
+}
+.loopDiv button{
+    border: none;
+    background-color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+.loopChart button{
+    padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    margin: 0px;
+}
+
+.recentSales{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 40px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.137);
+}
+.resentProduct{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.dflex{
+    display: grid;
+    grid-template-columns: .5fr 1.5fr 2fr .5fr .4fr;
+    justify-content: start;
+    text-align: start;
+    margin: 15px 0;
+}
+.topSelling{
+     background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 40px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.137);
+}
+.dflex2{
+    display: grid;
+    grid-template-columns: .9fr 2fr .5fr .5fr .4fr;
+    justify-content: start;
+    text-align: start;
+    margin: 15px 0;
+    align-items: center;
+}
+.topSelling>div img{
+    width: 70px;
+}
+
+.dashboardright{
+    width: 39%;
+    height: 100%;
+    float: right;
+}
+
+@media screen and (max-width: 1250px) {
+  .dashboard {
+    margin-left: 0;
+    width: 100%;
+  }
+  .dashboardCont{
+    flex-direction: column;
+  }
+  .dashboardCont>div{
+    width: 100%;
+  }
+}
+@media(max-width: 500px) {
+  .dashboardLeftTop {
+    flex-direction: column;
+    text-align: start;
+  }
+  .dashboardLeftTop>div {
+    width: 100%;
+    margin-bottom: 20px;
+    justify-content: start;
+  }
+  .resentProduct input{
+    display: none;
+  }
+  .recentSales{
+    font-size: 13px;
+  }
+  .dnone {
+    display: none;
+  }
+  .dflex{
+    grid-template-columns: .5fr 1.5fr  .5fr .4fr;
+
+  }
+  .dflex2{
+    grid-template-columns: .9fr .5fr .5fr .4fr;
+
+  }
+}

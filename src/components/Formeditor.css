@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.Formeditor{
+    margin-top: 58px;
+    margin-left:270px ;
+    width: calc(100% - 310px);
+    height: calc(100% - 58px);
+    padding: 10px;
+    background-color: #f6fafe;
+}
+.Formeditor>h1{
+    margin-top: 10px;
+    color: #01076a;
+    font-size: 30px;
+    font-weight: 500;
+}
+.Formeditor>p{
+    margin-bottom: 20px;
+    color: #00023086;
+    cursor: pointer;
+}
+.Formeditor>p:hover{
+    color: #01076a;
+}
+.Formeditor>p>span{
+    color: #01076a;
+}
+.editContent{
+    display: flex;
+    gap: 30px;
+}
+.editContent>div, .past{
+    width: 50%;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgb(158, 158, 158);
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 5px;
+
+}
+
+.editContent strong{
+    margin-left: 10px;
+}
+.editContent>div>div,.past>div  {
+    border: 1px solid rgb(144, 144, 144);
+    margin-top: 20px;
+    padding: 20px;
+
+}
+.editContent>div>div div{
+    border-top: 1px solid black;
+    padding: 5px;
+    margin-top: 20px;
+}
+@media(max-width:900px){
+    .editContent{
+        flex-direction: column;
+    }
+    .editContent>div, .past{
+        width: 100%;
+    }
+}

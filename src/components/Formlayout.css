@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.Formlayout{
+    margin-top: 58px;
+    margin-left:270px ;
+    width: calc(100% - 310px);
+    height: calc(100% - 58px);
+    padding: 10px;
+    background-color: #f6fafe;
+}
+.Formlayout>h1{
+    margin-top: 10px;
+    color: #01076a;
+    font-size: 30px;
+    font-weight: 500;
+}
+.Formlayout>p{
+    margin-bottom: 20px;
+    color: #00023086;
+    cursor: pointer;
+}
+.Formlayout>p:hover{
+    color: #01076a;
+}
+.Formlayout>p>span{
+    color: #01076a;
+}
+.formlayoutDiv{
+    display: flex;
+    gap: 30px;
+}
+.layotleft{
+    width: 50%;
+}
+
+.layotleft>div{
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgb(158, 158, 158);
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 5px;
+}
+.layotleft>div>div{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    margin-top: 30px;
+}
+.layotleft input,.layotleft select{
+    padding: 10px;
+}
+.restbyn{
+    background-color: rgb(131, 131, 131);
+}
+.subbtn{
+    background-color: #000dff;
+}
+.subbtn,.restbyn{
+    padding: 10px;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    margin: 15px 5px;
+    cursor: pointer;
+}
+@media(max-width:900px){
+    .formlayoutDiv{
+        flex-direction: column;
+    }
+    .formlayoutDiv>div{
+        width: 100%;
+    }
+}

@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+nav{
+    position: fixed;
+    top: 58px;
+    left: 0;
+    width: 250px;
+    height: calc(100% - 30px);
+    padding: 20px;
+    box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    z-index: 2;
+}
+.sidebar {
+  position: fixed;
+  top: 58px;
+  left: -250px; /* yashirin holat */
+  width: 250px;
+  height: calc(100% - 58px);
+  background-color: white;
+  transition: left 0.3s ease;
+  
+}
+.sidebar.open {
+  left: 0; /* ochilgan holat */
+}
+
+.sidebar.open {
+  left: 0; /* ochilgan holat */
+}
+nav>ul> li{
+    list-style: none;
+    font-size: 17px;
+    padding: 10px 15px;
+    color: rgb(0, 0, 37);
+    margin: 5px 0;
+    
+    align-items: center;
+    border-radius: 5px;
+    
+}
+nav>ul> p{
+    font-size: 12px;
+    
+    color: rgb(0, 0, 37);
+
+    margin: 10px 0;
+    padding-left: 15px;
+}
+.blue{
+    color: rgb(0, 0, 95);
+    text-decoration: none;
+}
+.blue:hover{
+    color: rgb(12, 12, 218);
+}
+nav li:hover{
+    /* background-color: #ecf3fb; */
+    cursor: pointer;
+    color: rgb(12, 12, 218);
+}
+nav>ul>li>ul>li{
+    margin-left: 40px;
+    margin-top: 5px;
+    padding: 5px;
+    text-decoration: none;
+    color: blue;
+    font-size: 17px;
+}
+li:hover{
+    color: rgb(12, 12, 218);
+    
+}
+
+@media(max-width:1250px){
+    nav{
+        position: fixed;
+        top: 58px;
+        left: -250px;
+        width: 250px;
+        height: calc(100% - 30px);
+        padding: 20px;
+        box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.1);
+        background-color: #fff;
+        transition: left 0.3s ease-in-out;
+    }
+    
+}

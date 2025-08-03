@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+header h1 {
+    font-size: 27px;
+    color: #0d0275;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+header>div {
+    display: flex;
+    align-items: center;
+}
+.logo{
+    width: 25px;
+}
+.profileImg{
+    width: 30px;
+    border-radius: 50%;
+}
+.headerSearch {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+}
+.headerSearch button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 34px;
+    color: #0d0275;
+    font-weight: 400;
+}
+.headerSearch button:hover  {
+    nav{
+        margin-left: 0;
+    }
+}
+.headerSearch input {
+    padding: 8px 10px;
+    border: 1px solid #a4a3a3;
+    border-radius: 4px;
+    width: 300px;
+}
+.sesrchI {
+    position: absolute;
+    right: 10px;
+    color: #0d0275;
+    font-size: 20px;
+    cursor: pointer;
+}
+.headerRight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.headerRight div {
+    position: relative;
+}
+.headerRight div i {
+    font-size: 24px;
+    color: #1e4ac4;
+    cursor: pointer;
+}
+.headerRight div span {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: #3dea12;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.headerRight h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0d0275;
+    font-size: 16px;
+}
+@media(max-width:1250px){
+    .headerSearch{
+        display: flex;
+        justify-content: space-between;
+        width: 80%;
+        margin: 5px 20px 0 20px;
+        align-items: center;
+        
+    }
+    .headerSearch input{
+        display: none;
+    }
+    
+
+    
+}
+@media(max-width:700px){
+    
+    .header h1{
+        position: fixed;
+        top: 13px;
+        left: 20px;
+        width: 30px;
+        overflow: hidden;
+        
+    }
+    .headerSearch button{
+        position: fixed;
+        top: 13px;
+        left: 55px;
+
+    }
+    .sesrchI{
+        display: none;
+    }
+}

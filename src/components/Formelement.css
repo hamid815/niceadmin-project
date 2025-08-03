@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.formElementCont{
+    margin-top: 58px;
+    margin-left:270px ;
+    width: calc(100% - 310px);
+    height: calc(100% - 58px);
+    padding: 10px;
+    background-color: #f6fafe;
+}
+.formElementCont>h1{
+    margin-top: 10px;
+    color: #01076a;
+    font-size: 30px;
+    font-weight: 500;
+}
+.formElementCont>p{
+    margin-bottom: 20px;
+    color: #00023086;
+    cursor: pointer;
+}
+.formElementCont>p:hover{
+    color: #01076a;
+}
+.formElementCont>p>span{
+    color: #01076a;
+}
+
+.formElement{
+    display: flex;
+    gap: 30px;
+}
+.formElementLeft,.formElementRight{
+    width: 50%;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px #e3e3e3;
+}
+.formElement>div>div{
+    display: grid;
+    grid-template-columns: .5fr 3fr;
+    margin-top: 15px;
+}
+.formElementLeft input{
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 1px solid #d9dada;
+}
+.radio{
+    display: grid;
+    grid-template-columns: .03fr 1fr;
+    gap: 2px;
+    margin-left: 10px;
+}
+
+.formElement>div option{
+    padding: 5px;
+    font-size: 15px;
+}
+.rangee{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+.floating{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    
+}
+
+.floating input,.floating select,select{
+    padding: 10px 20px;
+    border: 1px solid #8b8b8b86;
+    border-radius: 10px;
+}
+
+.floating option{
+    padding: 6px;
+}
+.floatgr1{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.floatgr1>div{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+@media screen and (max-width: 1050px) {
+    .formElementCont{
+        margin-left: 0;
+        width: 100%;
+    }
+    .formElement{
+        flex-direction: column;
+    }
+    .formElementLeft,.formElementRight{
+        width: 100%;
+    }
+    .formElement input{
+        width: 100%;
+        
+    }
+}
+@media(max-width:700px){
+    .formElement>div>div{
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,51 @@
+
+.not {
+  text-align: center;
+  padding: 100px 20px 40px;
+  background-color: #f6f9ff;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #012970;
+  position: relative;
+}
+
+.not h1 {
+  font-size: 120px;
+  color: #4154f1;
+  margin-bottom: 10px;
+}
+
+.not h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.back-home {
+  background-color: #4154f1;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 50px;
+}
+
+.notfound-illustration img {
+    width: 400px;
+    height: auto;
+}
+
+.credit {
+  margin-top: 40px;
+  color: #6c757d;
+  font-size: 13px;
+}
+
+.credit a {
+  color: #4154f1;
+  text-decoration: none;
+}
+
